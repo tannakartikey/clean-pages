@@ -4,7 +4,7 @@ A Claude skill that makes web pages simple, calm and made for a phone first.
 
 ![The same plumber's homepage on a phone: made by Claude without the skill, and with it](examples/images/before-after.jpg)
 
-**See both pages live:** [proposals.kartikey.dev/skills/clean-pages](https://proposals.kartikey.dev/skills/clean-pages/)
+**See both pages live:** [snkweb.com/skills/clean-pages](https://snkweb.com/skills/clean-pages/)
 
 ## What it does
 
@@ -39,7 +39,7 @@ Counted from each page's code, and the length from full-page pictures at 360 x 6
 
 The pages as Claude wrote them: [without the skill](examples/without-skill/index.html) and
 [with it](examples/with-skill/index.html). To see them with their fonts, open them live:
-[without](https://proposals.kartikey.dev/skills/clean-pages/before/) and [with](https://proposals.kartikey.dev/skills/clean-pages/after/).
+[without](https://snkweb.com/skills/clean-pages/before/) and [with](https://snkweb.com/skills/clean-pages/after/).
 
 ## Install
 
@@ -67,7 +67,7 @@ Font License): host the file yourself, or load it from Google Fonts, which sends
 
 Kartikey Tanna, partner and CTO in two US-based, AI-native companies, one of them [Hero Group LLC](https://herogroup.ai),
 and the founder of [eKard](https://ekard.app). He and his wife Sweta, a designer for more than ten years, make websites
-for businesses: [see what we do](https://proposals.kartikey.dev/).
+for businesses: [see what we do](https://snkweb.com/).
 
 ## License
 
